@@ -115,4 +115,4 @@ Use this project only on files you own or are authorized to examine. Metadata an
 
 ## License and attribution
 
-The repository is distributed under the included MIT license. `metasweep/` originated as a separate metadata-analysis project; retain its attribution when redistributing or modifying that code.
+Copyright © 2026. All rights reserved. See the included `LICENSE` file for the project's copyright notice. `metasweep/` originated as a separate metadata-analysis project; retain its attribution when redistributing or modifying that code.
